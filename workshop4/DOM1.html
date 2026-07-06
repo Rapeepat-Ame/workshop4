@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+
+<h1>มหาวิทยาลัยราชภัฏนครปฐม</h1>
+
+<p id="first">Welcome</p>
+<p>Welcome</p>
+<p>นักศึกษาจะได้เรียนรู้</p>
+
+<h1>Nakhon Pathom Rajabhat University</h1>
+
+<div class="forth"></div>
+
+<img>
+
+<script>
+const element = document.getElementById("first");
+element.textContent = "Welcome to my website";
+
+const element1 = document.querySelector("h1");
+element1.textContent = "สาขาวิชาวิทยาการคอมพิวเตอร์";
+element1.style.color = "red";
+
+const element2 = document.querySelectorAll("p");
+
+element2.forEach((paragraph) => {
+    paragraph.innerHTML =
+    "<h2>หลักสูตรวิทยาศาสตรบัณฑิต สาขาวิชาวิทยาการคอมพิวเตอร์</h2>";
+    paragraph.style.fontSize = "20px";
+});
+
+const element3 = document.querySelector(".forth");
+element3.innerHTML = "<h2>NPRU</h2>";
+
+const imgElem = document.querySelector("img");
+imgElem.setAttribute("height", "300");
+imgElem.src = "https://tenor.com/th/view/nightwing-mido-discowing-dance-cute-gif-12849318806712842037.gif";
+
+const newH2 = document.createElement("h2");
+newH2.textContent = "Computer Science @ NPRU";
+document.body.appendChild(newH2);
+
+</script>
+
+</body>
+</html>
